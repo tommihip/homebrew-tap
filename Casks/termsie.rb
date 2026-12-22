@@ -1,6 +1,6 @@
 cask "termsie" do
-  version "0.9.1"
-  sha256 "dbd44f973ff8cce6aab50d42903109dc3414d37fad2ed4fc9157d891a7b74f29"
+  version "0.9.2"
+  sha256 "dce2f739e6968857881368ebab55b0660803ffb1af9bcbafc700bebdd4e75a2e"
 
   url "https://github.com/tommihip/termsie/releases/download/v#{version}/Termsie-#{version}.dmg"
   name "Termsie"
